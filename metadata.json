@@ -1,0 +1,6 @@
+{
+  "name": "AJ Brain",
+  "description": "An AI-powered offline-first personal and work productivity second brain combining Smart Notes, AI Assistant, Task Centre, Work & Personal workspaces, File Hub, Universal Clipboard, and Private Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
